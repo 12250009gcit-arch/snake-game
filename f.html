@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🐍 Snake Game</title>
+  <link rel="stylesheet" href="s.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+
+    <div class="game-card">
+      <div class="game-header">
+        <h1>🐍 Snake Game</h1>
+        <p class="mode-label">Mode:
+          <select id="speedMode">
+            <option value="slow">Slow</option>
+            <option value="normal" selected>Normal</option>
+            <option value="fast">Fast</option>
+          </select>
+        </p>
+      </div>
+
+      <canvas id="gameCanvas" width="500" height="500"></canvas>
+    </div>
+
+    <div class="info-card">
+      <p class="instructions">
+        Use Arrow Keys ⬆️⬇️⬅️➡️ to move.<br />
+        Eat 🍎 to grow and 🍋 for bonus points!
+      </p>
+
+      <div class="scoreboard">
+        <div>Score: <span id="score">0</span></div>
+        <div>Time: <span id="timer">0</span> sec</div>
+        <div>High Score (<span id="modeName">Normal</span>): <span id="highScore">0</span></div>
+      </div>
+
+      <div class="buttons">
+        <button id="restartBtn">🔄 Restart</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="e.js"></script>
+</body>
+</html>
